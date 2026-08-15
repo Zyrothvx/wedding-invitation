@@ -1,0 +1,481 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #111;
+    overflow: hidden;
+}
+
+.invitation {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+
+.page {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateX(100%);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease,
+        visibility 0.8s;
+}
+
+.page.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+.content {
+    max-width: 650px;
+    animation: fadeUp 1s ease;
+}
+
+h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+.small-text {
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+button,
+.map-button {
+    display: inline-block;
+
+    margin-top: 35px;
+
+    padding: 14px 30px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #111;
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+button:hover,
+.map-button:hover {
+    transform: scale(1.05);
+}
+
+.ring {
+    font-size: 70px;
+    animation: float 2s infinite ease-in-out;
+}
+
+.heart {
+    font-size: 70px;
+    animation: heartbeat 1.2s infinite;
+}
+
+.details {
+    margin: 30px 0;
+}
+
+.details p {
+    margin: 12px;
+}
+
+.events div {
+    padding: 15px;
+}
+
+.events h3 {
+    font-size: 25px;
+}
+
+.events p {
+    font-size: 16px;
+}
+
+#page1 {
+    background: #f8efe5;
+}
+
+#page2 {
+    background: #fff8f0;
+}
+
+#page3 {
+    background: #f5e6d3;
+}
+
+#page4 {
+    background: #f8eeee;
+}
+
+#page5 {
+    background: #eee8df;
+}
+
+#page6 {
+    background: #f7e8e8;
+}
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+}
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 17px;
+    }
+
+}
+/* =================================
+   WEDDING INVITATION COVER DESIGN
+   ================================= */
+
+#cover {
+    background: #fff8f0;
+    color: #5a3d42;
+
+    overflow: hidden;
+}
+
+/* Main cover content */
+
+#cover .content {
+    position: relative;
+    z-index: 5;
+
+    max-width: 650px;
+
+    animation: coverAppear 1.5s ease;
+}
+
+/* Invitation heading */
+
+#cover h1 {
+    font-family: Georgia, serif;
+
+    font-size: 58px;
+
+    color: #7b4b55;
+
+    letter-spacing: 1px;
+
+    margin: 18px 0;
+}
+
+/* Small heading */
+
+#cover .small-text {
+    color: #9b6870;
+
+    font-size: 17px;
+
+    letter-spacing: 3px;
+}
+
+/* Ring - remove floating effect */
+
+#cover .ring {
+    font-size: 65px;
+
+    margin: 20px 0;
+
+    animation: none;
+}
+
+/* Invitation paragraph */
+
+#cover p:not(.small-text) {
+    color: #765c60;
+
+    font-size: 19px;
+
+    max-width: 500px;
+
+    margin: auto;
+}
+
+/* Open invitation button */
+
+#cover button {
+    background: #9b6870;
+
+    color: white;
+
+    border: 1px solid #9b6870;
+
+    padding: 15px 35px;
+
+    border-radius: 30px;
+
+    font-size: 17px;
+
+    letter-spacing: 1px;
+
+    box-shadow: 0 8px 20px rgba(100, 60, 70, 0.18);
+
+    transition: all 0.3s ease;
+}
+
+#cover button:hover {
+    background: #7b4b55;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 25px rgba(100, 60, 70, 0.25);
+}
+
+/* Cover entrance animation */
+
+@keyframes coverAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+/* Falling flowers */
+
+#cover {
+    overflow: hidden;
+}
+
+.flowers {
+    position: absolute;
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+.flowers span {
+    position: absolute;
+
+    top: -50px;
+
+    font-size: 25px;
+
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+/* Flower positions and speeds */
+
+.flowers span:nth-child(1) {
+    left: 5%;
+    animation-duration: 7s;
+}
+
+.flowers span:nth-child(2) {
+    left: 15%;
+    animation-duration: 9s;
+    animation-delay: 2s;
+}
+
+.flowers span:nth-child(3) {
+    left: 25%;
+    animation-duration: 6s;
+    animation-delay: 1s;
+}
+
+.flowers span:nth-child(4) {
+    left: 35%;
+    animation-duration: 8s;
+    animation-delay: 3s;
+}
+
+.flowers span:nth-child(5) {
+    left: 45%;
+    animation-duration: 10s;
+    animation-delay: 1s;
+}
+
+.flowers span:nth-child(6) {
+    left: 55%;
+    animation-duration: 7s;
+    animation-delay: 2s;
+}
+
+.flowers span:nth-child(7) {
+    left: 65%;
+    animation-duration: 9s;
+    animation-delay: 3s;
+}
+
+.flowers span:nth-child(8) {
+    left: 75%;
+    animation-duration: 6s;
+    animation-delay: 1s;
+}
+
+.flowers span:nth-child(9) {
+    left: 85%;
+    animation-duration: 8s;
+    animation-delay: 2s;
+}
+
+.flowers span:nth-child(10) {
+    left: 95%;
+    animation-duration: 10s;
+}
+
+/* Falling animation */
+
+@keyframes fall {
+
+    0% {
+        transform:
+            translateY(-50px)
+            rotate(0deg);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    50% {
+        transform:
+            translateY(50vh)
+            translateX(40px)
+            rotate(180deg);
+    }
+
+    100% {
+        transform:
+            translateY(110vh)
+            translateX(-40px)
+            rotate(360deg);
+
+        opacity: 0;
+    }
+
+}
+/* Background for pages after the invitation cover */
+
+.page:not(#cover) {
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(255, 220, 225, 0.7),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(245, 225, 190, 0.6),
+            transparent 35%
+        ),
+        #fffaf5;
+
+    color: #5a4545;
+}
+
+/* Headings on other pages */
+
+.page:not(#cover) h1,
+.page:not(#cover) h2 {
+    color: #7b4f57;
+    font-family: Georgia, serif;
+}
+
+/* Text on other pages */
+
+.page:not(#cover) p {
+    color: #705b5b;
+}
+/* Page 1 decorative element */
+
+.page1-flower {
+    font-size: 28px;
+    margin: 15px 0;
+    letter-spacing: 8px;
+}

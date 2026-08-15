@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wedding Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<audio id="weddingMusic" loop>
+    <source src="assets/wedding.mp3" type="audio/mpeg
+    ">
+</audio>
+    <div class="invitation">
+<!-- WEDDING INVITATION COVER -->
+<section class="page active" id="cover">
+<div class="flowers">
+
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌺</span>
+    <span>🌼</span>
+    <span>🌸</span>
+    <span>🌺</span>
+    <span>🌼</span>
+    <span>🌸</span>
+    <span>🌺</span>
+    <span>🌸</span>
+
+</div>
+    <div class="content">
+
+        <p class="small-text">
+            ✨ A Special Invitation ✨
+        </p>
+
+        <h1>Wedding Invitation</h1>
+
+        <div class="ring">💍</div>
+
+        <p>
+            We invite you to celebrate
+            this beautiful occasion with us.
+        </p>
+
+        <button onclick="openInvitation()">
+            💌 Open Invitation
+        </button>
+
+    </div>
+
+</section>
+        <!-- PAGE 1 -->
+        <section class="page" id="page1">
+
+            <div class="content">
+
+                <p class="small-text">
+                    Together with their families
+                </p>
+
+                <h1>You're Invited</h1>
+
+                <div class="page1-flower">🌸 ✨ 🌸</div>
+
+                <p>
+                    To celebrate the wedding of
+                </p>
+
+                <button onclick="nextPage()">
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 2 -->
+        <section class="page" id="page2">
+
+            <div class="content">
+
+                <p class="small-text">
+                    Two hearts, one beautiful journey
+                </p>
+
+                <h1>
+                    Arpit <span>&</span> Dimple
+                </h1>
+
+                <p>
+                    request the pleasure of your company
+                    on their special day.
+                </p>
+
+                <button onclick="nextPage()">
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 3 -->
+        <section class="page" id="page3">
+
+            <div class="content">
+
+                <h2>Wedding Ceremony</h2>
+
+                <div class="details">
+
+                    <p>📅 <strong>09 February 2026</strong></p>
+
+                    <p>⏰ <strong>8:00 PM</strong></p>
+
+                    <p>📍 <strong>Anand Resort, Sitapur</strong></p>
+
+                </div>
+
+                <button onclick="nextPage()">
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 4 -->
+        <section class="page" id="page4">
+
+            <div class="content">
+
+                <h2>Wedding Events</h2>
+
+                <div class="events">
+
+    <div>
+        <h3>💍 Engagement</h3>
+        <p>08 February · 6:00 PM</p>
+    </div>
+
+    <div>
+        <h3>🌼 Haldi & Mehndi</h3>
+        <p>08 February · 11:00 AM</p>
+    </div>
+
+    <div>
+        <h3>❤️ Wedding</h3>
+        <p>09 February · 7:00 PM</p>
+    </div>
+
+</div>
+
+                <button onclick="nextPage()">
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 5 -->
+        <section class="page" id="page5">
+
+            <div class="content">
+
+                <h2>Wedding Venue</h2>
+
+                <p>
+                    Anand Resort<br>
+                    Sitapur Road<br>
+                    Karwi
+                </p>
+
+                <a
+                    class="map-button"
+                    href="https://maps.app.goo.gl/f3eXNFbmThdjKG377"
+                    target="_blank">
+                    📍 Open Google Maps
+                </a>
+
+                <br><br>
+
+                <button onclick="nextPage()">
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 6 -->
+        <section class="page" id="page6">
+
+            <div class="content">
+
+                <div class="heart">❤️</div>
+
+                <h1>See You There!</h1>
+
+                <p>
+                    Your presence will make our
+                    special day even more memorable.
+                </p>
+
+                <p class="small-text">
+                    With love,<br>
+                    Arpit & Dimple
+                </p>
+
+                <button onclick="restartInvitation()">
+                    ↻ Start Again
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
